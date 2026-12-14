@@ -12,7 +12,7 @@ It is not a general election-results tool. It covers Edinburgh and the 2022 resu
 - `tests`: `smoke_test.bash` (the map builds) and `e2e_test.bash` (the image serves the map).
 - `pins`, `scripts`, `.githooks`: pinned gitleaks and the pre-commit secret scan.
 - `.github`: CI (`test-and-publish.yaml`, `gitleaks.yml`) and Dependabot.
-- `docs/use-cases.md`: what this repo must keep doing, each use case with the check that proves it.
+- `USE_CASES.md`: what Kestrel must keep doing, each use case with the check that proves it; `docs/use-cases.md`: what holds across the repo (publishing, secrets).
 
 ## Setup
 
